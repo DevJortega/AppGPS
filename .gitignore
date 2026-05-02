@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+
+# Local config (NO subir)
+local.properties
+
+# IDE (Android Studio / IntelliJ)
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Keystore (MUY IMPORTANTE)
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
